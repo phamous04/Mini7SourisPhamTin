@@ -32,8 +32,10 @@ public class LigneElastique  extends JPanel {
 			@Override
 			public void mouseClicked(MouseEvent e) {
 				
-					x1 = e.getX();
-					y1 = e.getY();
+				afficher = true;
+					x2 = e.getX();
+					y2 = e.getY();
+				
 				repaint();
 			}
 		});
@@ -41,10 +43,10 @@ public class LigneElastique  extends JPanel {
 			@Override
 			public void mouseMoved(MouseEvent e) {
 				
-				x2 = e.getX();
-				y2 = e.getY();
+				x1 = e.getX();
+				y1 = e.getY();
 				
-				afficher = true;
+				//afficher = true;
 				repaint();
 			}
 		});
