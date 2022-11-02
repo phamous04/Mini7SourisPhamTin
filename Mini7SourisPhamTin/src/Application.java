@@ -69,5 +69,9 @@ public class Application extends JFrame {
 		FormesColorees formesColorees = new FormesColorees();
 		formesColorees.setBounds(455, 11, 343, 198);
 		contentPane.add(formesColorees);
+		
+		LigneElastique ligneElastique = new LigneElastique();
+		ligneElastique.setBounds(455, 220, 343, 321);
+		contentPane.add(ligneElastique);
 	}//fin constructeur
 }
