@@ -11,7 +11,7 @@ import java.awt.event.ActionEvent;
 
 /**
  * Application pour tester certains evenements de la souris
- *
+ *@author Tin Pham
  */
 
 public class Application extends JFrame {

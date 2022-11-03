@@ -12,7 +12,7 @@ import java.awt.event.MouseMotionAdapter;
 /**
  * Permet a un utilisateur d'afficher des formes
  * en fonction du nombre de clics effectues
- *
+ *@author Tin Pham
  */
 public class FormesColorees extends JPanel {
 	/** identifiant de classe **/

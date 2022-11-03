@@ -12,13 +12,13 @@ import javax.swing.JPanel;
 /**
  * Permet d'afficher une ligne dont l'extremite est determinee par le mouvement
  * du curseur
- *
+ *@author Tin Pham
  */
 public class LigneElastique extends JPanel {
 	/** identifiant de classe **/
 	private static final long serialVersionUID = 1L;
 	/** extremites de la ligne a tracer **/
-	private int x1 = 0, y1 = 0, x2 = 0, y2 = 0;
+	private int x1, y1, x2, y2;
 	/** la ligne tracee par l'utilisateur **/
 	private Line2D.Double ligne;
 	/** variable permettant d'afficher le point rouge **/
@@ -26,6 +26,7 @@ public class LigneElastique extends JPanel {
 
 	/**
 	 * Constructeur
+	 * 
 	 */
 	public LigneElastique() {
 		addMouseListener(new MouseAdapter() {
@@ -37,10 +38,7 @@ public class LigneElastique extends JPanel {
 				y1 = e.getY();
 
 				if (e.getClickCount() == 2) {
-					x1 = 0;
-					y1 = 0;
-					x2 = 0;
-					y2 = 0;
+				afficher = false;
 				}
 
 				repaint();
@@ -49,11 +47,11 @@ public class LigneElastique extends JPanel {
 		addMouseMotionListener(new MouseMotionAdapter() {
 			@Override
 			public void mouseMoved(MouseEvent e) {
-
+				
+				
 				x2 = e.getX();
 				y2 = e.getY();
 
-				afficher = true;
 				repaint();
 			}
 		});
